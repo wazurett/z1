@@ -72,7 +72,7 @@ namespace z1
             public void Magic() //Магия
             {
                 krasota += 20;
-                nastr += 10;
+                nastr += 20;
             }
         }
 
