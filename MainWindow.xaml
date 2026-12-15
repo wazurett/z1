@@ -19,6 +19,7 @@
         <Button Content="Выполнить" HorizontalAlignment="Left" Margin="10,46,0,0" VerticalAlignment="Top" Height="74" Width="385" Click="Button_Click"/>
         <TextBox x:Name="tb" HorizontalAlignment="Left" Margin="10,146,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="385" Height="25"/>
         <TextBlock HorizontalAlignment="Left" Height="16" Margin="10,125,0,0" TextWrapping="Wrap" Text="Количество поручений" VerticalAlignment="Top" Width="385"/>
+        <Button Content="Задание с вариантом 11" HorizontalAlignment="Left" Margin="10,389,0,0" VerticalAlignment="Top" Height="35" Width="158" Click="Button_Click_1"/>
 
     </Grid>
 </Window>
