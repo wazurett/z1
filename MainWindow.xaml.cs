@@ -65,7 +65,7 @@ namespace z1
 
             public void Putesh() //Путешествие
             {
-                nastr += 10;
+                nastr += 15;
                 krasota -= 5;
             }
 
